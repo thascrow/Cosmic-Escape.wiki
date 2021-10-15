@@ -9,17 +9,17 @@
 <br>	
  **Participants:**
 	
-                 <br>Name:
-                 <br>Name:
-                 <br>Name:
-                 <br>Name:
+                 * Name:
+*                  Name:
+*                  Name:
+*                  Name:
 
 
 
 <br>**Meeting Items**
 
 
-<br>**Item 1:**
+<br> **Item 1:**
 
 * 1.1
 * 1.2
@@ -31,7 +31,7 @@
 * 2.2	
 * 2.3	
 
-<br>** Item 3:** 
+<br> ** Item 3:** 
 
 * 3.1
 * 3.2
