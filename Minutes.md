@@ -1,8 +1,8 @@
 
 # “Zathura“ Minutes
 
-## Date, time:	xx.xx.xxxx, xxxx am/pm
-## Location:	KW102/Virtual
+ **Date, time:**	xx.xx.xxxx, xxxx am/pm
+ **Location:**	KW102/Virtual
 	
 ## Participants:
 	
@@ -34,5 +34,5 @@ Meeting Items
 * 3.2
 * 3.3
 
-Any Other Business (AOB)
+## Any Other Business (AOB)
 
