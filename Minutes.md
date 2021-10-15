@@ -1,7 +1,7 @@
 
 # “Zathura“ Minutes
 
- **Date, time:**	xx.xx.xxxx, xxxx am/pm \n
+ **Date, time:**	xx.xx.xxxx, xxxx am/pm <br>
  **Location:**	KW102/Virtual
 	
 ## Participants:
