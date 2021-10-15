@@ -1,39 +1,41 @@
 
-# “Zathura“ Minutes
+“Zathura“ Minutes
+
+# Week 1
 
  **Date, time:**	xx.xx.xxxx, xxxx am/pm 
 <br>
  **Location:**	KW102/Virtual
+<br>	
+ **Participants:**
 	
-## Participants:
-	
-*                 Name:
-*                 Name:
-*                 Name:
-*                 Name:
+                 <br>Name:
+                 <br>Name:
+                 <br>Name:
+                 <br>Name:
 
 
 
-# Meeting Items
+<br>**Meeting Items**
 
 
-## # Item 1:
+<br>**Item 1:**
 
 * 1.1
 * 1.2
 * 1.3
 
-## Item 2: 
+<br> **Item 2:** 
 
 * 2.1	
 * 2.2	
 * 2.3	
 
-## Item 3: 
+<br>** Item 3:** 
 
 * 3.1
 * 3.2
 * 3.3
 
-## Any Other Business (AOB)
+<br> **Any Other Business (AOB)**
 
