@@ -9,7 +9,7 @@
 <br>	
  **Participants:**
 	
-                 * Name:
+*                  Name:
 *                  Name:
 *                  Name:
 *                  Name:
