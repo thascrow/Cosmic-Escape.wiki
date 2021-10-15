@@ -1,26 +1,36 @@
 
-“Project Name“
-Minutes
+# “Zathura“ Minutes
 
 Date, time:	xx.xx.xxxx, xxxx am/pm
 Location:	KW102/Virtual
 	
-Participants:	Name 1
-Name 2
-…
+Participants:	Name:
+                Name:
+                Name:
+                Name:
 
 
 
 Meeting Items
-Item	Topic
-1.
-Item 1:
-2.
-Item 2: Topic A
-2.1	Xxx
-2.2	Yyy2.3	Zzz
-3.
-Item 3: Topic B
-4.
+
+
+## # Item 1:
+
+1.1
+1.2
+1.3
+
+## Item 2: 
+
+2.1	
+2.2	
+2.3	
+
+## Item 3: 
+
+3.1
+3.2
+3.3
+
 Any Other Business (AOB)
 
