@@ -39,3 +39,55 @@
 
 <br> **Any Other Business (AOB)**
 
+
+
+
+
+
+
+
+
+
+
+“Zathura“ Minutes
+
+# Week 2
+
+ **Date, time:**	22.10.2021, 12.22 pm 
+<br>
+ **Location:**	KW102
+<br>	
+ **Participants:**
+	
+*                  Name: Matteo
+*                  Name: Matthew 
+*                  Name: Omar
+*                  Name: Augustin
+
+
+
+<br>**Meeting Items**
+
+
+<br> **Item 1:** Design concept document
+
+* 1.1 High Concept, 
+* 1.2 Target audience
+* 1.3 Interaction model
+* 1.4 Interface Metaphor
+* 1.5 Interface paradigm
+
+<br> **Item 2:** Homework
+
+* 2.1	everyone keep up communication and ideas flowing
+* 2.2	Finish the Gantt Chart Programmer and artist
+* 2.3	Designer will need to finish the high concept in the design concept
+
+<br> **Item 3:** Gantt Chart
+
+* 3.1 just a first mock up 
+
+
+<br> **Any Other Business (AOB)**
+
+
