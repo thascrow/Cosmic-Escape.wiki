@@ -88,6 +88,56 @@
 * 3.1 just a first mock up 
 
 
-<br> **Any Other Business (AOB)**
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+“Zathura“ Minutes
+
+# Week 3
+
+ **Date, time:**	29.10.2021, 12.32 pm 
+<br>
+ **Location:**	KW102
+<br>	
+ **Participants:**
+	
+*                  Name: Matteo
+*                  Name: Matthew 
+*                  Name: Omar ( Online )
+*                  Name: Augustin
+
+
+
+<br>**Meeting Items**
+
+
+<br> **Item 1:** Requirements
+
+* 1.1 User Functions 
+* 1.2 Non Functional Requirements
+* 1.3 Security
+* 1.4 Prioritized requirements with MoSCoW
+
+
+<br> **Item 2:** Homework
+
+* 2.1	everyone finish adding stuff to the requirments
+
+
+
+
 
 
