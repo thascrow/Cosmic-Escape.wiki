@@ -140,4 +140,47 @@
 
 
 
+“Zathura“ Minutes
+
+# Week 4
+
+ **Date, time:**	12.11.2021, 12.38 pm 
+<br>
+ **Location:**	KW102
+<br>	
+ **Participants:**
+	
+*                  Name: Matteo
+*                  Name: Matthew 
+*                  Name: Omar 
+*                  Name: Augustin
+
+
+
+<br>**Meeting Items**
+
+
+<br> **Item 1:** Designs
+
+* 1.1 low fidelity enviroment and character designs
+* 1.2 Psudo Code
+* 1.3 Games Mechanics
+* 1.4 Menu interface
+
+
+<br> **Item 2:** Homework
+
+* 2.1 high fedelity designs 
+
+
+
+
+
+
+
+
+
+
+
+
 
