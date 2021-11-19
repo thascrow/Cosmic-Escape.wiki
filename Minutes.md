@@ -176,6 +176,41 @@
 
 
 
+“Zathura“ Minutes
+
+# Week 5
+
+ **Date, time:**	19.11.2021, 12.40 pm 
+<br>
+ **Location:**	KW102
+<br>	
+ **Participants:**
+	
+*                  Name: Matteo
+*                  Name: Matthew
+*                  Name: Omar
+*                  Name: Agustin
+
+
+
+<br>**Meeting Items**
+
+
+<br> **Item 1:** Heuristic evaluation
+
+* 1.1 started heuristic, evaluation worksheet
+
+<br> **Item 2:** High fedelity
+
+* 2.1	development of high fedelity designs
+* 2.2  finised development of low fedelity designs
+
+
+
+<br> **Any Other Business (AOB)**
+
+
+
 
 
 
