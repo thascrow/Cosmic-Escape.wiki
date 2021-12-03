@@ -250,7 +250,7 @@
 
 # Week 7
 
- **Date, time:**	19.11.2021, 12.02 pm 
+ **Date, time:**	3.12.2021, 12.02 pm 
 <br>
  **Location:**	KW102
 <br>	
