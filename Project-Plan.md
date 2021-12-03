@@ -1,1 +1,1 @@
-![](https://media.discordapp.net/attachments/763749872200318977/916308265334366239/Gantt_Chart.png?width=1231&height=630)
+![](https://media.discordapp.net/attachments/763749872200318977/916308265334366239/Gantt_Chart.png?width=1920&height=1080)
