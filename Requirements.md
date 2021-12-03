@@ -12,7 +12,7 @@
             </tr>
             <tr>
                 <td style="width: 392.1pt;border-right: 1pt solid rgb(153, 153, 153);border-bottom: 1pt solid rgb(153, 153, 153);border-left: 1pt solid rgb(153, 153, 153);border-image: initial;border-top: none;padding: 0cm 5.4pt;vertical-align: top;">
-                    <h3 style='margin:0cm;font-size:15px;font-family:"Arial",sans-serif;'>User Functions (Website + your solution)</h3>
+                    <h3 style='margin:0cm;font-size:15px;font-family:"Arial",sans-serif;'>User Functions</h3>
                 </td>
                 <td style="width: 66.4pt;border-top: none;border-left: none;border-bottom: 1pt solid rgb(153, 153, 153);border-right: 1pt solid rgb(153, 153, 153);padding: 0cm 5.4pt;vertical-align: top;">
                     <p style='margin:0cm;font-size:15px;font-family:"Arial",sans-serif;'>&nbsp;</p>
@@ -348,7 +348,7 @@
             </tr>
             <tr>
                 <td style="width: 392.1pt;border-right: 1pt solid rgb(153, 153, 153);border-bottom: 1pt solid rgb(153, 153, 153);border-left: 1pt solid rgb(153, 153, 153);border-image: initial;border-top: none;padding: 0cm 5.4pt;vertical-align: top;">
-                    <h3 style='margin:0cm;font-size:15px;font-family:"Arial",sans-serif;'>User Interface ( MOSTLY HOW IT WILL LOOK LIKE )</h3>
+                    <h3 style='margin:0cm;font-size:15px;font-family:"Arial",sans-serif;'>User Interface</h3>
                 </td>
                 <td style="width: 66.4pt;border-top: none;border-left: none;border-bottom: 1pt solid rgb(153, 153, 153);border-right: 1pt solid rgb(153, 153, 153);padding: 0cm 5.4pt;vertical-align: top;">
                     <p style='margin:0cm;font-size:15px;font-family:"Arial",sans-serif;'>&nbsp;</p>
