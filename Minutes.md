@@ -214,6 +214,37 @@
 
 
 
+“Zathura“ Minutes
+
+# Week 5
+
+ **Date, time:**	19.11.2021, 12.40 pm 
+<br>
+ **Location:**	KW102
+<br>	
+ **Participants:**
+	
+*                  Name: Matteo (Online)
+*                  Name: Matthew
+*                  Name: Omar (Online)
+*                  Name: Agustin
+
+
+
+<br>**Meeting Items**
+
+
+<br> **Item 1:** High fedelity
+
+* 2.1	Finish development of high fedelity designs
+
+
+
+
+<br> **Any Other Business (AOB)**
+
+
+
 
 
 
