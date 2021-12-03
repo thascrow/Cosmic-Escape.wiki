@@ -218,7 +218,7 @@
 
 # Week 6
 
- **Date, time:**	19.11.2021, 12.40 pm 
+ **Date, time:**	26.11.2021, 12.05 pm 
 <br>
  **Location:**	KW102
 <br>	
@@ -246,7 +246,35 @@
 
 
 
+“Zathura“ Minutes
 
+# Week 7
+
+ **Date, time:**	19.11.2021, 12.02 pm 
+<br>
+ **Location:**	KW102
+<br>	
+ **Participants:**
+	
+*                  Name: Matteo (Online)
+*                  Name: Matthew
+*                  Name: Omar (Online)
+*                  Name: Agustin
+
+
+
+<br>**Meeting Items**
+
+
+<br> **Item 1:** GitHub
+
+* 2.1	Finalization of the wiki, uploading of all the document needed.
+* 2.2   Finalising Gantt Chart
+
+
+
+
+<br> **Any Other Business (AOB)**
 
 
 
