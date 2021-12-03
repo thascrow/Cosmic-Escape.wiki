@@ -1,5 +1,3 @@
-N/A
-
 # AGUSTIN
 
 # MATTEO 
