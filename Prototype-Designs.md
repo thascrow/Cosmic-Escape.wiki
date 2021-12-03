@@ -13,6 +13,13 @@
 ![](https://media.discordapp.net/attachments/763749872200318977/916287103975976991/Kid_2.png?width=245&height=630) <br>
 
 # MATTHEW
+![](https://cdn.discordapp.com/attachments/763749872200318977/916289874989056060/HighFid-_Menu.png) <br>
+![](https://cdn.discordapp.com/attachments/763749872200318977/916291893380415539/HighFid-_HeursticPauseMenu.png) <br>
+![](https://cdn.discordapp.com/attachments/763749872200318977/916289875723038740/HighFid-GameBoard-Recovered.png) <br>
+![](https://cdn.discordapp.com/attachments/763749872200318977/916289875479781386/HighFid-DiceRollRecovered.png) <br>
+![](https://cdn.discordapp.com/attachments/763749872200318977/916289875932758106/HighFid-JailedDice.png) <br>
+![](https://cdn.discordapp.com/attachments/763749872200318977/916289875270062120/HighFid-_Robot_MiniGame.png) <br>
+![](https://cdn.discordapp.com/attachments/763749872200318977/916289874364100628/HighFid-_Asteriod_MiniGame.png) <br>
 
 # OMAR
 
