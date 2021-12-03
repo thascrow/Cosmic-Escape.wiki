@@ -1,4 +1,4 @@
-# Welcome to the Zathuranians wiki!
+# Welcome to the Cosmic Escape wiki!
 
 ## Members of the group:
 
