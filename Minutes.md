@@ -216,7 +216,7 @@
 
 “Zathura“ Minutes
 
-# Week 5
+# Week 6
 
  **Date, time:**	19.11.2021, 12.40 pm 
 <br>
