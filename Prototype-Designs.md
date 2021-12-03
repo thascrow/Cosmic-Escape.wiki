@@ -17,7 +17,7 @@
 ![](https://cdn.discordapp.com/attachments/763749872200318977/916289875723038740/HighFid-GameBoard-Recovered.png) <br>
 ![](https://cdn.discordapp.com/attachments/763749872200318977/916289875479781386/HighFid-DiceRollRecovered.png) <br>
 ![](https://cdn.discordapp.com/attachments/763749872200318977/916289875932758106/HighFid-JailedDice.png) <br>
-![](https://cdn.discordapp.com/attachments/763749872200318977/916289875270062120/HighFid-_Robot_MiniGame.png) <br>
+![](https://cdn.discordapp.com/attachments/763749872200318977/916334175903166534/HighFid-_Robot_MiniGame.png) <br>
 ![](https://cdn.discordapp.com/attachments/763749872200318977/916289874364100628/HighFid-_Asteriod_MiniGame.png) <br>
 
 # Omar
