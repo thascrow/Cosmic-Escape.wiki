@@ -1,4 +1,13 @@
-<h2 style='margin-top:0cm;margin-right:0cm;margin-bottom:12.0pt;margin-left:0cm;font-size:17px;font-family:"Arial",sans-serif;'>List of Requirements</h2>
+<p style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;line-height:107%;font-size:15px;font-family:"Calibri",sans-serif;'>The aim of this document is to analyse and understand the main functions and attribute that could or will be implemented in the game.</p>
+<p style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;line-height:107%;font-size:15px;font-family:"Calibri",sans-serif;'>In order to succeed in the creation of the artefact, in regard to the concept and vision document, the user must be able to use certain functions, such as rolling a dice, playing in local multiplayer, download the game from the website and exit and pause the game.</p>
+<p style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;line-height:107%;font-size:15px;font-family:"Calibri",sans-serif;'>The table below will illustrate the functions and their priority.</p>
+
+
+
+
+
+
+
 <div align="center" style='margin:0cm;font-size:15px;font-family:"Arial",sans-serif;'>
     <table style="border-collapse:collapse;border:none;">
         <tbody>
