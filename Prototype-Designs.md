@@ -1,9 +1,8 @@
-# AGUSTIN
+# Agustin
 ![](https://cdn.discordapp.com/attachments/637295766448373792/916285533456580678/high_fidelity_board.png)
 ![](https://cdn.discordapp.com/attachments/637295766448373792/916286696813887498/main_room_design.png)
 
-# MATTEO 
-
+# Matteo
 ![](https://media.discordapp.net/attachments/763749872200318977/916287102591860746/Side_Zorgon.png?width=763&height=630) <br>
 ![](https://media.discordapp.net/attachments/763749872200318977/916287103267115038/Front_Zorgon.png?width=768&height=630) <br>
 ![](https://media.discordapp.net/attachments/763749872200318977/916287103464259655/Front.png?width=434&height=630) <br>
@@ -12,7 +11,7 @@
 ![](https://media.discordapp.net/attachments/763749872200318977/916287103707545681/Kid_1.png?width=267&height=630)  <br>
 ![](https://media.discordapp.net/attachments/763749872200318977/916287103975976991/Kid_2.png?width=245&height=630) <br>
 
-# MATTHEW
+# Mattew
 ![](https://cdn.discordapp.com/attachments/763749872200318977/916289874989056060/HighFid-_Menu.png) <br>
 ![](https://cdn.discordapp.com/attachments/763749872200318977/916291893380415539/HighFid-_HeursticPauseMenu.png) <br>
 ![](https://cdn.discordapp.com/attachments/763749872200318977/916289875723038740/HighFid-GameBoard-Recovered.png) <br>
@@ -21,6 +20,6 @@
 ![](https://cdn.discordapp.com/attachments/763749872200318977/916289875270062120/HighFid-_Robot_MiniGame.png) <br>
 ![](https://cdn.discordapp.com/attachments/763749872200318977/916289874364100628/HighFid-_Asteriod_MiniGame.png) <br>
 
-# OMAR
+# Omar
 
 
