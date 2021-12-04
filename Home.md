@@ -1,4 +1,4 @@
-# Welcome to the Cosmic Escape wiki!
+# Welcome to the Cosmic Escape Wiki!
 
 ## Members of the group:
 
