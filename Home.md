@@ -1,6 +1,6 @@
 # Welcome to the Cosmic Escape Wiki!
 
-## Members of the group:
+## Members
 
 * **Matthew Bowyer** - Designer & Programmer
 * **Matteo Curti** - Artist & Designer
