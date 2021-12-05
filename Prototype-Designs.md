@@ -21,7 +21,9 @@
 ![](https://cdn.discordapp.com/attachments/763749872200318977/916289874364100628/HighFid-_Asteriod_MiniGame.png) <br>
 
 # Mechanics (Omar)
-**Character movement flow chart**
-![](https://media.discordapp.net/attachments/916309502121353216/917065613074128906/Enemy_Flow_Chart_Prototype.jpeg)
 **Enemy flow chart**
+
+![](https://media.discordapp.net/attachments/916309502121353216/917065613074128906/Enemy_Flow_Chart_Prototype.jpeg)
+**Character movement flow chart**
+
 ![](https://media.discordapp.net/attachments/916309502121353216/917078326294741042/Player_Movement.jpeg)
