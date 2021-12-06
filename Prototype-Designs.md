@@ -23,12 +23,12 @@
 # Mechanics (Omar)
 **Enemy flow chart**
 
-![](https://media.discordapp.net/attachments/916309502121353216/917065613074128906/Enemy_Flow_Chart_Prototype.jpeg)
+![](https://media.discordapp.net/attachments/916309502121353216/917065613074128906/Enemy_Flow_Chart_Prototype.jpeg) <br>
 **Character movement flow chart**
 
-![](https://media.discordapp.net/attachments/916309502121353216/917078326294741042/Player_Movement.jpeg)
+![](https://media.discordapp.net/attachments/916309502121353216/917078326294741042/Player_Movement.jpeg) <br>
 **Pause mechanic flow chart**
 
-![](https://media.discordapp.net/attachments/916309502121353216/917488254780059728/Pause_Mechanic_Flow_Chart.jpeg)
+![](https://media.discordapp.net/attachments/916309502121353216/917488254780059728/Pause_Mechanic_Flow_Chart.jpeg) <br>
 
 
