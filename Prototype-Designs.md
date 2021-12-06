@@ -27,3 +27,8 @@
 **Character movement flow chart**
 
 ![](https://media.discordapp.net/attachments/916309502121353216/917078326294741042/Player_Movement.jpeg)
+**Pause mechanic flow chart**
+
+![](https://media.discordapp.net/attachments/916309502121353216/917488254780059728/Pause_Mechanic_Flow_Chart.jpeg)
+
+
