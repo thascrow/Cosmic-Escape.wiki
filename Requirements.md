@@ -279,6 +279,18 @@
                     <p style='margin:0cm;font-size:15px;font-family:"Arial",sans-serif;'>MUST</p>
                 </td>
             </tr>
+<tr>
+                <td style="width: 392.1pt;border-right: 1pt solid rgb(153, 153, 153);border-bottom: 1pt solid rgb(153, 153, 153);border-left: 1pt solid rgb(153, 153, 153);border-image: initial;border-top: none;padding: 0cm 5.4pt;vertical-align: top;">
+                    <div style='margin:0cm;font-size:15px;font-family:"Arial",sans-serif;'>
+                        <ol style="margin-bottom:0cm;list-style-type: undefined;margin-left:8px;">
+                            <li style='margin:0cm;font-size:15px;font-family:"Arial",sans-serif;'><strong><span style='font-family:"MS Mincho";'>The player must be able to move in the mini games.</span></strong></li>
+                        </ol>
+                    </div>
+                </td>
+                <td style="width: 66.4pt;border-top: none;border-left: none;border-bottom: 1pt solid rgb(153, 153, 153);border-right: 1pt solid rgb(153, 153, 153);padding: 0cm 5.4pt;vertical-align: top;">
+                    <p style='margin:0cm;font-size:15px;font-family:"Arial",sans-serif;'>MUST</p>
+                </td>
+            </tr>
             <tr>
                 <td style="width: 392.1pt;border-right: 1pt solid rgb(153, 153, 153);border-bottom: 1pt solid rgb(153, 153, 153);border-left: 1pt solid rgb(153, 153, 153);border-image: initial;border-top: none;padding: 0cm 5.4pt;vertical-align: top;">
                     <div style='margin:0cm;font-size:15px;font-family:"Arial",sans-serif;'>
