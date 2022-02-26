@@ -31,4 +31,8 @@
 
 ![](https://media.discordapp.net/attachments/916309502121353216/917488254780059728/Pause_Mechanic_Flow_Chart.jpeg) <br>
 
+# Beta Video Link
+https://youtu.be/X9ePoVssuc0
+
+
 
