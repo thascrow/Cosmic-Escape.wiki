@@ -294,7 +294,7 @@
             <td>
                 <div>
                     <div>
-                        <p>Dates: 11/02/22 &ndash; /02/22&nbsp;</p>
+                        <p>Dates: 11/02/22 &ndash; 25/02/22&nbsp;</p>
                     </div>
                 </div>
             </td>
