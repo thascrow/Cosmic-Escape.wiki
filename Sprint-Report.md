@@ -278,3 +278,140 @@
     </tbody>
 </table>
 <p style='margin-top:0cm;margin-right:0cm;margin-bottom:8.0pt;margin-left:0cm;line-height:107%;font-size:15px;font-family:"Calibri",sans-serif;text-align:center;'><strong><span style="color:white;">SPRINT REPORT</span></strong></p>
+
+<table border="1">
+    <tbody>
+        <tr>
+            <td>
+                <div>
+                    <div>
+                        <p>Sprint number: 3&nbsp;</p>
+                    </div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <div>
+                    <div>
+                        <p>Dates: 11/02/22 &ndash; /02/22&nbsp;</p>
+                    </div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <div>
+                    <div>
+                        <p>Scrum Master: Agustin&nbsp;</p>
+                    </div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <div>
+                    <div>
+                        <p>Tasks set for the Sprint (Sprint Backlog):&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>Agustin&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>Texture game board and minigame sound effects.&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>Matteo&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>Make 3D cards and textures. Start&nbsp;animating.&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>Matthew&nbsp;<br>Polishing the main menu and star background.&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>Omar&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>Player and enemy attack mechanics.&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>&nbsp;</p>
+                    </div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <div>
+                    <div>
+                        <p>Sprint Review - Report on what has been done and how:&nbsp;&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>The sprint review was held on 17/02/22 and attended by Agustin, Matteo, Matthew and Omar.&nbsp;&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>Before approving or rejecting the Sprint backlog items as noted above, key outputs and decisions from the review were:&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>Agustin&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>The game board texture has been created in the style of the movie &lsquo;Zathura&rsquo;, and applied to the board model that was previously create. Some minigame sound effects&nbsp;have been created.&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>Matteo&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>All cards from the board game have been completed and a solid start to the animations&nbsp;required&nbsp;for the game.&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>Matthew&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>Main menu has been completed with an addition of the cosmic escape logo. The star background has since been replaced with a rotating view of the&nbsp;characters&nbsp;around the table and board game.&nbsp;<br>&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>Omar&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>Player and enemy attack mechanics have been developed and implemented into the group Unity project on&nbsp;schedule.&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>&nbsp;</p>
+                    </div>
+                    <div>
+                        <p>&nbsp;</p>
+                    </div>
+                </div>
+            </td>
+        </tr>
+    </tbody>
+</table>
