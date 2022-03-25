@@ -293,7 +293,7 @@
                         <p>&nbsp;</p>
                     </div>
                     <div>
-                        <p>The sprint review was held on 17/02/22 and attended by Agustin, Matteo, Matthew and Omar.&nbsp;&nbsp;</p>
+                        <p>The sprint review was held on 25/02/22 and attended by Agustin, Matteo, Matthew and Omar.&nbsp;&nbsp;</p>
                     </div>
                     <div>
                         <p>&nbsp;</p>
